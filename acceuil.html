@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AllôDocteur est un service de consultation à domicile">
+    <title>AllôDocteur</title>
+    <link rel="stylesheet" href="styleacceuil.css">
+</head>
+<body>
+    <header class="site-header" id="accueil">
+        <nav class="navigation" aria-label="Navigation principale">
+            <a class="brand" href="#accueil" aria-label="AllôDocteur, accueil">
+                <img src="bol.png" alt="AllôDocteur — Votre Santé, Notre joie !">
+            </a>
+            <ul class="navigation-links">
+                <li><a class="active" href="#accueil" aria-current="page">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-mark"></span>Votre santé, notre joie !</p>
+                <h1 id="hero-title">Votre santé,<br><span>notre joie</span></h1>
+                <p class="hero-description">
+                    Un accompagnement médical pensé autour de vos besoins et de ceux de votre famille.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#services">Découvrir nos services</a>
+                    <a class="button button-secondary" href="#contact">Nous contacter</a>
+                </div>
+                <ul class="hero-highlights" aria-label="Nos engagements">
+                    <li><span class="highlight-icon" aria-hidden="true">+</span>Écoute attentive</li>
+                    <li><span class="highlight-icon" aria-hidden="true">+</span>Approche humaine</li>
+                    <li><span class="highlight-icon" aria-hidden="true">+</span>Votre santé d'abord</li>
+                </ul>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-orbit" aria-hidden="true"></div>
+                <img class="doctor-image" src="docteur.png" alt="Médecin souriant en blouse blanche">
+                <div class="visual-note">
+                    <span class="visual-note-icon" aria-hidden="true">+</span>
+                    <span><strong>AllôDocteur</strong><small>À vos côtés, au quotidien</small></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="services" aria-labelledby="services-title">
+            <div class="section-heading">
+                <p class="eyebrow">Notre expertise</p>
+                <h2 class="specialty-title" id="services-title">Médecine générale</h2>
+                <p>Un accompagnement de proximité pour vos besoins de santé.</p>
+            </div>
+            <div class="service-grid">
+                <article class="service-card" id="service-consultation">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32"><path d="M6 7h20v15H15l-6 5v-5H6z"/><path d="M11 13h10m-10 4h7"/></svg>
+                    </div>
+                    <h3>Consultation</h3>
+                    <p>Un échange pour comprendre vos besoins et vous orienter.</p>
+                    <a href="#contact">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="service-card" id="service-examen">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 10v12m-6-6h12"/></svg>
+                    </div>
+                    <h3>Examen</h3>
+                    <p>Une évaluation clinique adaptée à votre situation.</p>
+                    <a href="#contact">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="service-card" id="service-prelevement">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32"><path d="M16 4s-8 9-8 15a8 8 0 0 0 16 0c0-6-8-15-8-15Z"/><path d="M12 20a4 4 0 0 0 4 4"/></svg>
+                    </div>
+                    <h3>Prélèvement</h3>
+                    <p>Un prélèvement réalisé selon l’évaluation médicale.</p>
+                    <a href="#contact">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="service-card" id="service-ordonnance">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32"><path d="M9 4h10l5 5v19H9z"/><path d="M18 4v6h6M13 16h7m-7 4h7"/></svg>
+                    </div>
+                    <h3>Prescrire une ordonnance</h3>
+                    <p>Une prescription adaptée après évaluation de votre situation.</p>
+                    <a href="#contact">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="service-card" id="service-diagnostic">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32"><circle cx="14" cy="14" r="8"/><path d="m20 20 7 7M11 14h6m-3-3v6"/></svg>
+                    </div>
+                    <h3>Diagnostic</h3>
+                    <p>Une analyse des symptômes pour orienter la prise en charge.</p>
+                    <a href="#contact">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="service-card" id="service-traitement">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32"><path d="M10 22a7 7 0 0 1 0-10l2-2a7 7 0 0 1 10 10l-2 2a7 7 0 0 1-10 0Z"/><path d="m12 20 8-8"/></svg>
+                    </div>
+                    <h3>Traitement</h3>
+                    <p>Un traitement adapté à vos besoins de santé.</p>
+                    <a href="#contact">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="info-grid" aria-label="Informations sur AllôDocteur">
+            <article class="info-card info-card-accent">
+                <p class="info-kicker">Prenez soin de vous</p>
+                <h2>La santé au quotidien</h2>
+                <p>De bons repères et un accompagnement adapté peuvent faire la différence.</p>
+                <a class="text-link" href="#services">Explorer les services <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="info-card" id="a-propos">
+                <p class="info-kicker">Notre approche</p>
+                <h2>Pourquoi AllôDocteur ?</h2>
+                <ul class="approach-list">
+                    <li>Une écoute attentive</li>
+                    <li>Une approche centrée sur vos besoins</li>
+                </ul>
+            </article>
+            <article class="info-card info-card-highlight">
+                <p class="info-kicker">À chaque étape</p>
+                <h2>Un accompagnement qui vous ressemble</h2>
+                <p>Parce que chaque situation est différente, votre parcours mérite toute notre attention.</p>
+                <a class="text-link" href="#a-propos">En savoir plus <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="info-card info-card-contact" id="contact">
+                <p class="info-kicker">Nous sommes à votre écoute</p>
+                <h2>Une question ?</h2>
+                <p>Consultez nos services et trouvez les informations dont vous avez besoin.</p>
+                <a class="button button-primary" href="#services">Voir nos services</a>
+            </article>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#accueil" aria-label="AllôDocteur, retour à l'accueil">
+                    <img src="bol.png" alt="AllôDocteur — Votre santé, notre joie !">
+                </a>
+            </div>
+            <nav class="footer-column" aria-label="Navigation de pied de page">
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-column" aria-label="Nos services">
+                <h2>Nos services</h2>
+                <ul>
+                    <li><a href="#service-consultation">Consultation</a></li>
+                    <li><a href="#service-examen">Examen</a></li>
+                    <li><a href="#service-prelevement">Prélèvement</a></li>
+                    <li><a href="#service-ordonnance">Prescrire une ordonnance</a></li>
+                    <li><a href="#service-diagnostic">Diagnostic</a></li>
+                    <li><a href="#service-traitement">Traitement</a></li>
+                </ul>
+            </nav>
+            <div class="footer-column footer-social">
+                <h2>Suivez-nous</h2>
+                <div class="social-links">
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok (ouvre un nouvel onglet)">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.62-.01 3.93-.02.08 1.53.63 3.04 1.74 4.12 1.1 1.12 2.64 1.64 4.14 1.79v4.03c-1.4-.05-2.8-.34-4.04-.94-.54-.25-1.04-.57-1.53-.9-.01 2.75.01 5.5-.02 8.25-.07 1.32-.5 2.62-1.26 3.7-1.23 1.82-3.36 3.01-5.56 3.05-1.35.08-2.7-.29-3.85-.99-1.9-1.14-3.26-3.26-2.95-5.46-.02-2.12 1.02-4.22 2.73-5.53 1.94-1.5 4.64-2.16 7.07-1.7.02 1.48-.04 2.96-.04 4.44-1.52-.49-3.35-.35-4.55.75-.88.72-1.29 1.84-1.18 2.96.13 1.02.75 1.98 1.65 2.48.91.53 2.05.68 3.06.37.93-.29 1.73-.97 2.15-1.85.27-.47.36-.98.37-1.51.02-3.48.02-6.97.02-10.45.01-.18-.02-.36.01-.54z"/></svg>
+                    </a>
+                    <span class="social-icon" role="img" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.002 10.125 11.854v-8.385H7.078v-3.469h3.047V9.429c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.953h-1.513c-1.491 0-1.956.93-1.956 1.885v2.262h3.328l-.532 3.469h-2.796v8.385C19.612 23.075 24 18.092 24 12.073z"/></svg>
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© AllôDocteur</p>
+        </div>
+    </footer>
+</body>
+</html>
