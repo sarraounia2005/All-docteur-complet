@@ -277,6 +277,36 @@ body {
     mix-blend-mode: multiply;
 }
 
+.doctor-location {
+    position: absolute;
+    top: 20px;
+    bottom: auto;
+    left: 4px;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 11px 14px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 26px rgba(24, 55, 34, 0.16);
+    color: #13832c;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.doctor-location svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+}
+
 .visual-note {
     position: absolute;
     right: 4px;
@@ -535,6 +565,11 @@ body {
         min-height: 420px;
     }
 
+    .doctor-location {
+        top: 14px;
+        bottom: auto;
+    }
+
     .hero-highlights {
         gap: 10px 14px;
     }
@@ -582,6 +617,12 @@ body {
     .hero-visual {
         min-height: 360px;
         margin: 0 -12px;
+    }
+
+    .doctor-location {
+        top: 12px;
+        padding: 9px 11px;
+        font-size: 17px;
     }
 
     .visual-orbit {
