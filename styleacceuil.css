@@ -268,7 +268,7 @@ body {
 
 .doctor-image {
     position: absolute;
-    right: 3.5px;
+    right: -4px;
     bottom: 0;
     width: calc(100% + 13px);
     height: calc(100% + 13px);
@@ -667,6 +667,10 @@ body {
 }
 
 @media (max-width: 420px) {
+    .doctor-image {
+        right: -64px;
+    }
+
     .service-grid,
     .info-grid {
         grid-template-columns: 1fr;
