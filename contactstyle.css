@@ -137,14 +137,11 @@
     color: #14842d;
 }
 
-.contact-method-icon svg {
+.contact-method-icon img {
+    display: block;
     width: 27px;
     height: 27px;
-    fill: none;
-    stroke: currentColor;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    stroke-width: 1.8;
+    object-fit: contain;
 }
 
 .contact-method h3 {
@@ -236,10 +233,23 @@
     background-color: #111111;
 }
 
+.social-links img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
 .social-media-icon svg {
     width: 52px;
     height: 52px;
     fill: currentColor;
+}
+
+.social-media-icon img {
+    display: block;
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
 }
 
 .publications-section {
@@ -311,10 +321,11 @@
     color: #ffffff;
 }
 
-.publication-facebook-icon svg {
+.publication-facebook-icon img {
+    display: block;
     width: 22px;
     height: 22px;
-    fill: currentColor;
+    object-fit: contain;
 }
 
 .publication-card h3 {
@@ -394,6 +405,11 @@
     .social-media-icon {
         width: 76px;
         height: 76px;
+    }
+
+    .social-media-icon img {
+        width: 46px;
+        height: 46px;
     }
 
     .social-media-icon svg {
