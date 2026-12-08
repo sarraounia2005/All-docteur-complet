@@ -42,6 +42,11 @@ body {
     object-position: center;
 }
 
+.social-lien{
+    width: 42px;
+    height: 42px;
+}
+
 .navigation-links {
     display: flex;
     align-items: center;
